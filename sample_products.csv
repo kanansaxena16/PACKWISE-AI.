@@ -1,0 +1,4 @@
+product,category,product_weight_g,product_length_cm,product_width_cm,product_height_cm,package_material,package_length_cm,package_width_cm,package_height_cm,packaging_weight_g
+Glass skincare bottle,Cosmetics,250,8,8,15,Corrugated cardboard,15,15,20,80
+Packaged cereal,Food,500,18,7,25,Paperboard,22,10,30,35
+Retail accessory,Retail,120,10,8,3,Corrugated cardboard,20,15,8,45
