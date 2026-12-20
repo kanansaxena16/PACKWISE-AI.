@@ -1,8 +1,8 @@
 import streamlit as st
 import pandas as pd
 from PIL import Image
-from modules.analyzer import analyze_packaging
-from modules.ai_review import ai_review
+from analyzer import analyze_packaging
+from ai_review import ai_review
 
 st.set_page_config(page_title='PACKWISE AI', page_icon='📦', layout='wide')
 st.markdown('''<style>.block-container{padding-top:2rem;max-width:1200px}.hero{padding:1.5rem 1.8rem;border-radius:18px;background:linear-gradient(120deg,#102c2b,#1c5b50);color:white}.hero p{color:#d9eee8;margin-bottom:0}</style>''', unsafe_allow_html=True)
